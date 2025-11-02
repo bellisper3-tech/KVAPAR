@@ -1,0 +1,2593 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1368</width>
+    <height>1010</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>KVAPAR</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">background-color: rgb(0, 0, 0);
+color: rgb(190, 202, 218);
+selection-color: rgb(63,63,63);
+font: 75 11pt &quot;Consolas&quot;;
+selection-background-color:rgb(181, 192, 208);
+</string>
+  </property>
+  <property name="toolButtonStyle">
+   <enum>Qt::ToolButtonIconOnly</enum>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <property name="styleSheet">
+    <string notr="true"/>
+   </property>
+   <layout class="QGridLayout" name="gridLayout">
+    <item row="0" column="0">
+     <widget class="QFrame" name="frame">
+      <property name="styleSheet">
+       <string notr="true">background-color: rgb(0, 0, 0);</string>
+      </property>
+      <property name="frameShape">
+       <enum>QFrame::StyledPanel</enum>
+      </property>
+      <property name="frameShadow">
+       <enum>QFrame::Raised</enum>
+      </property>
+      <layout class="QGridLayout" name="gridLayout_6">
+       <property name="spacing">
+        <number>0</number>
+       </property>
+       <item row="0" column="0">
+        <widget class="QFrame" name="frame_2">
+         <property name="sizePolicy">
+          <sizepolicy hsizetype="Preferred" vsizetype="Preferred">
+           <horstretch>0</horstretch>
+           <verstretch>0</verstretch>
+          </sizepolicy>
+         </property>
+         <property name="font">
+          <font>
+           <family>Consolas</family>
+           <pointsize>11</pointsize>
+           <weight>9</weight>
+           <italic>false</italic>
+           <bold>false</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QFrame{
+	background-color: rgb(0, 0, 0);
+	border: 1px solid rgb(112, 144, 89);
+	border-right: 0.5px solid rgb(112, 144, 89);
+}
+</string>
+         </property>
+         <property name="frameShape">
+          <enum>QFrame::StyledPanel</enum>
+         </property>
+         <property name="frameShadow">
+          <enum>QFrame::Raised</enum>
+         </property>
+         <property name="lineWidth">
+          <number>1</number>
+         </property>
+         <layout class="QGridLayout" name="gridLayout_2">
+          <property name="leftMargin">
+           <number>1</number>
+          </property>
+          <property name="topMargin">
+           <number>1</number>
+          </property>
+          <property name="rightMargin">
+           <number>1</number>
+          </property>
+          <property name="bottomMargin">
+           <number>1</number>
+          </property>
+          <item row="0" column="0">
+           <widget class="MatplotLibPlotWidget" name="overlay_image_2" native="true">
+            <property name="styleSheet">
+             <string notr="true">background-color: rgb(0, 0, 0);</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item row="0" column="1">
+        <widget class="QFrame" name="frame_3">
+         <property name="sizePolicy">
+          <sizepolicy hsizetype="Preferred" vsizetype="Preferred">
+           <horstretch>0</horstretch>
+           <verstretch>0</verstretch>
+          </sizepolicy>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">QFrame{
+	background-color: rgb(0, 0, 0);
+	border: 1px solid rgb(112, 144, 89);
+	border-left: 0,5px solid rgb(112, 144, 89);
+}</string>
+         </property>
+         <property name="frameShape">
+          <enum>QFrame::StyledPanel</enum>
+         </property>
+         <property name="frameShadow">
+          <enum>QFrame::Raised</enum>
+         </property>
+         <layout class="QGridLayout" name="gridLayout_3">
+          <property name="leftMargin">
+           <number>1</number>
+          </property>
+          <property name="topMargin">
+           <number>1</number>
+          </property>
+          <property name="rightMargin">
+           <number>1</number>
+          </property>
+          <property name="bottomMargin">
+           <number>1</number>
+          </property>
+          <property name="horizontalSpacing">
+           <number>7</number>
+          </property>
+          <item row="0" column="0">
+           <widget class="MatplotLibPlotWidget" name="overlay_image" native="true">
+            <property name="styleSheet">
+             <string notr="true">background-color: rgb(0, 0, 0);</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item row="1" column="0">
+        <widget class="QFrame" name="frame_4">
+         <property name="styleSheet">
+          <string notr="true">QFrame{
+	background-color: rgb(0, 0, 0);
+	border: 1px solid rgb(112, 144, 89);
+	border-top: 0,5px solid rgb(112, 144, 89);
+}</string>
+         </property>
+         <property name="frameShape">
+          <enum>QFrame::StyledPanel</enum>
+         </property>
+         <property name="frameShadow">
+          <enum>QFrame::Raised</enum>
+         </property>
+         <layout class="QGridLayout" name="gridLayout_4" rowstretch="0">
+          <property name="leftMargin">
+           <number>1</number>
+          </property>
+          <property name="topMargin">
+           <number>1</number>
+          </property>
+          <property name="rightMargin">
+           <number>1</number>
+          </property>
+          <property name="bottomMargin">
+           <number>1</number>
+          </property>
+          <item row="0" column="0">
+           <widget class="MatplotLibPlotWidget" name="overlay_image_3" native="true">
+            <property name="styleSheet">
+             <string notr="true">background-color: rgb(0, 0, 0);</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item row="1" column="1">
+        <widget class="QFrame" name="frame_5">
+         <property name="sizePolicy">
+          <sizepolicy hsizetype="Preferred" vsizetype="Preferred">
+           <horstretch>0</horstretch>
+           <verstretch>0</verstretch>
+          </sizepolicy>
+         </property>
+         <property name="frameShape">
+          <enum>QFrame::StyledPanel</enum>
+         </property>
+         <property name="frameShadow">
+          <enum>QFrame::Raised</enum>
+         </property>
+         <layout class="QGridLayout" name="gridLayout_5">
+          <property name="leftMargin">
+           <number>1</number>
+          </property>
+          <property name="topMargin">
+           <number>1</number>
+          </property>
+          <property name="rightMargin">
+           <number>1</number>
+          </property>
+          <property name="bottomMargin">
+           <number>1</number>
+          </property>
+          <item row="0" column="0">
+           <widget class="QTabWidget" name="tabWidget">
+            <property name="sizePolicy">
+             <sizepolicy hsizetype="Preferred" vsizetype="Preferred">
+              <horstretch>0</horstretch>
+              <verstretch>0</verstretch>
+             </sizepolicy>
+            </property>
+            <property name="mouseTracking">
+             <bool>false</bool>
+            </property>
+            <property name="styleSheet">
+             <string notr="true">QTabBar::tab {
+    background-color: rgb(0, 0, 0);
+    font: 11pt &quot;Consolas&quot;;
+    color: rgb(143, 180, 110);
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 15px;
+    border-top-left-radius: 0px;
+    border-bottom-left-radius: 0px;
+    border-top: 2px solid rgb(112, 144, 89);
+    border-bottom: 2px solid rgb(112, 144, 89);
+    border-right: 2px solid rgb(112, 144, 89);
+    border-left: none;  /* Uklanja boju leve ivice */
+    height: 120px;
+}
+
+
+QTabBar::tab:selected {
+    background-color: rgb(59, 66, 71);
+    font: 11pt &quot;Consolas&quot;;
+    color: rgb(143, 180, 110);
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 15px;
+    border-top-left-radius: 0px;
+    border-bottom-left-radius: 0px;
+    border-top: 2px solid rgb(112, 144, 89);
+    border-bottom: 2px solid rgb(112, 144, 89);
+    border-right: 2px solid rgb(112, 144, 89);
+    border-left: none;  /* Uklanja boju leve ivice */
+    height: 120px;
+}
+
+QTabWidget::pane { 
+    border: 0px;  /* Uklanjanje ivice oko sadržaja ispod tabova */
+}
+</string>
+            </property>
+            <property name="tabPosition">
+             <enum>QTabWidget::East</enum>
+            </property>
+            <property name="tabShape">
+             <enum>QTabWidget::Rounded</enum>
+            </property>
+            <property name="currentIndex">
+             <number>0</number>
+            </property>
+            <property name="usesScrollButtons">
+             <bool>true</bool>
+            </property>
+            <property name="documentMode">
+             <bool>false</bool>
+            </property>
+            <property name="tabsClosable">
+             <bool>false</bool>
+            </property>
+            <property name="movable">
+             <bool>false</bool>
+            </property>
+            <property name="tabBarAutoHide">
+             <bool>false</bool>
+            </property>
+            <widget class="QWidget" name="tab">
+             <attribute name="title">
+              <string>Calculate</string>
+             </attribute>
+             <layout class="QGridLayout" name="gridLayout_79">
+              <item row="0" column="0">
+               <widget class="QFrame" name="frame_6">
+                <property name="styleSheet">
+                 <string notr="true">QFrame{
+	background-color: rgb(0, 0, 0);
+
+}</string>
+                </property>
+                <property name="frameShape">
+                 <enum>QFrame::StyledPanel</enum>
+                </property>
+                <property name="frameShadow">
+                 <enum>QFrame::Raised</enum>
+                </property>
+                <layout class="QGridLayout" name="gridLayout_67">
+                 <item row="0" column="1">
+                  <widget class="QGroupBox" name="groupBox_17">
+                   <property name="font">
+                    <font>
+                     <family>Consolas</family>
+                     <pointsize>11</pointsize>
+                     <weight>50</weight>
+                     <italic>false</italic>
+                     <bold>false</bold>
+                     <stylestrategy>PreferDefault</stylestrategy>
+                    </font>
+                   </property>
+                   <property name="styleSheet">
+                    <string notr="true">QGroupBox{
+	font: 11pt &quot;Consolas&quot;;
+	border: 2px solid rgb(112, 144, 89);
+	border-radius: 50px;
+	color: rgb(112, 144, 89);
+	background-color: rgb(30, 32, 29, 0.8);
+
+	}</string>
+                   </property>
+                   <property name="title">
+                    <string>Extracted parameters</string>
+                   </property>
+                   <property name="alignment">
+                    <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set>
+                   </property>
+                   <layout class="QGridLayout" name="gridLayout_68">
+                    <property name="topMargin">
+                     <number>21</number>
+                    </property>
+                    <property name="bottomMargin">
+                     <number>7</number>
+                    </property>
+                    <item row="0" column="0" alignment="Qt::AlignHCenter|Qt::AlignVCenter">
+                     <widget class="QFrame" name="frame_42">
+                      <property name="styleSheet">
+                       <string notr="true">QFrame{
+	background-color: rgb(24, 26, 23);
+
+}</string>
+                      </property>
+                      <property name="frameShape">
+                       <enum>QFrame::StyledPanel</enum>
+                      </property>
+                      <property name="frameShadow">
+                       <enum>QFrame::Raised</enum>
+                      </property>
+                      <layout class="QGridLayout" name="gridLayout_69" rowstretch="0,0,0,0">
+                       <property name="leftMargin">
+                        <number>50</number>
+                       </property>
+                       <property name="topMargin">
+                        <number>15</number>
+                       </property>
+                       <property name="rightMargin">
+                        <number>50</number>
+                       </property>
+                       <item row="0" column="0">
+                        <layout class="QHBoxLayout" name="horizontalLayout_36" stretch="1,1">
+                         <property name="spacing">
+                          <number>20</number>
+                         </property>
+                         <property name="topMargin">
+                          <number>0</number>
+                         </property>
+                         <property name="bottomMargin">
+                          <number>3</number>
+                         </property>
+                         <item>
+                          <widget class="QLabel" name="label_41">
+                           <property name="styleSheet">
+                            <string notr="true">color: rgb(143, 180, 110);
+background-color: rgba(98, 126, 82, 0);</string>
+                           </property>
+                           <property name="text">
+                            <string>SUV</string>
+                           </property>
+                          </widget>
+                         </item>
+                         <item>
+                          <widget class="QLineEdit" name="suv">
+                           <property name="styleSheet">
+                            <string notr="true">QLineEdit{
+	
+	background-color: rgb(59, 66, 71);
+	font: 11pt &quot;Consolas&quot;;
+	border: 2px solid rgb(59, 66, 71);
+	border-radius: 15px;
+	color: rgb(143, 180, 110);
+    width: 100px;
+    height: 30px;
+	}
+QLineEdit:hover{
+	border: 2px solid rgb(112, 144, 89);
+	}</string>
+                           </property>
+                           <property name="text">
+                            <string/>
+                           </property>
+                           <property name="alignment">
+                            <set>Qt::AlignCenter</set>
+                           </property>
+                           <property name="readOnly">
+                            <bool>true</bool>
+                           </property>
+                          </widget>
+                         </item>
+                        </layout>
+                       </item>
+                       <item row="1" column="0">
+                        <layout class="QHBoxLayout" name="horizontalLayout_37" stretch="1,1">
+                         <property name="spacing">
+                          <number>20</number>
+                         </property>
+                         <property name="bottomMargin">
+                          <number>3</number>
+                         </property>
+                         <item>
+                          <widget class="QLabel" name="label_42">
+                           <property name="styleSheet">
+                            <string notr="true">color: rgb(143, 180, 110);
+background-color: rgba(98, 126, 82, 0);</string>
+                           </property>
+                           <property name="text">
+                            <string>SUL</string>
+                           </property>
+                          </widget>
+                         </item>
+                         <item>
+                          <widget class="QLineEdit" name="sul">
+                           <property name="styleSheet">
+                            <string notr="true">QLineEdit{
+	
+	background-color: rgb(59, 66, 71);
+	font: 11pt &quot;Consolas&quot;;
+	border: 2px solid rgb(59, 66, 71);
+	border-radius: 15px;
+	color: rgb(143, 180, 110);
+    width: 100px;
+    height: 30px;
+	}
+QLineEdit:hover{
+	border: 2px solid rgb(112, 144, 89);
+	}</string>
+                           </property>
+                           <property name="text">
+                            <string/>
+                           </property>
+                           <property name="alignment">
+                            <set>Qt::AlignCenter</set>
+                           </property>
+                           <property name="readOnly">
+                            <bool>true</bool>
+                           </property>
+                          </widget>
+                         </item>
+                        </layout>
+                       </item>
+                       <item row="2" column="0">
+                        <layout class="QHBoxLayout" name="horizontalLayout_38" stretch="1,1">
+                         <property name="spacing">
+                          <number>20</number>
+                         </property>
+                         <property name="bottomMargin">
+                          <number>3</number>
+                         </property>
+                         <item>
+                          <widget class="QLabel" name="label_43">
+                           <property name="styleSheet">
+                            <string notr="true">color: rgb(143, 180, 110);
+background-color: rgba(98, 126, 82, 0);</string>
+                           </property>
+                           <property name="text">
+                            <string>MTV</string>
+                           </property>
+                          </widget>
+                         </item>
+                         <item>
+                          <widget class="QLineEdit" name="mtv">
+                           <property name="styleSheet">
+                            <string notr="true">QLineEdit{
+	
+	background-color: rgb(59, 66, 71);
+	font: 11pt &quot;Consolas&quot;;
+	border: 2px solid rgb(59, 66, 71);
+	border-radius: 15px;
+	color: rgb(143, 180, 110);
+    width: 100px;
+    height: 30px;
+	}
+QLineEdit:hover{
+	border: 2px solid rgb(112, 144, 89);
+	}</string>
+                           </property>
+                           <property name="text">
+                            <string/>
+                           </property>
+                           <property name="alignment">
+                            <set>Qt::AlignCenter</set>
+                           </property>
+                           <property name="readOnly">
+                            <bool>true</bool>
+                           </property>
+                          </widget>
+                         </item>
+                        </layout>
+                       </item>
+                       <item row="3" column="0">
+                        <layout class="QHBoxLayout" name="horizontalLayout_39" stretch="1,1">
+                         <property name="spacing">
+                          <number>20</number>
+                         </property>
+                         <item>
+                          <widget class="QLabel" name="label_44">
+                           <property name="styleSheet">
+                            <string notr="true">color: rgb(143, 180, 110);
+background-color: rgba(98, 126, 82, 0);</string>
+                           </property>
+                           <property name="text">
+                            <string>TLG</string>
+                           </property>
+                          </widget>
+                         </item>
+                         <item>
+                          <widget class="QLineEdit" name="tlg">
+                           <property name="styleSheet">
+                            <string notr="true">QLineEdit{
+	
+	background-color: rgb(59, 66, 71);
+	font: 11pt &quot;Consolas&quot;;
+	border: 2px solid rgb(59, 66, 71);
+	border-radius: 15px;
+	color: rgb(143, 180, 110);
+    width: 100px;
+    height: 30px;
+	}
+QLineEdit:hover{
+	border: 2px solid rgb(112, 144, 89);
+	}</string>
+                           </property>
+                           <property name="text">
+                            <string/>
+                           </property>
+                           <property name="alignment">
+                            <set>Qt::AlignCenter</set>
+                           </property>
+                           <property name="readOnly">
+                            <bool>true</bool>
+                           </property>
+                          </widget>
+                         </item>
+                        </layout>
+                       </item>
+                      </layout>
+                     </widget>
+                    </item>
+                    <item row="2" column="0" alignment="Qt::AlignHCenter|Qt::AlignVCenter">
+                     <widget class="QFrame" name="frame_43">
+                      <property name="styleSheet">
+                       <string notr="true">QFrame{
+	background-color: rgb(24, 26, 23);
+
+}</string>
+                      </property>
+                      <property name="frameShape">
+                       <enum>QFrame::StyledPanel</enum>
+                      </property>
+                      <property name="frameShadow">
+                       <enum>QFrame::Raised</enum>
+                      </property>
+                      <layout class="QGridLayout" name="gridLayout_70">
+                       <property name="leftMargin">
+                        <number>30</number>
+                       </property>
+                       <property name="topMargin">
+                        <number>30</number>
+                       </property>
+                       <property name="rightMargin">
+                        <number>30</number>
+                       </property>
+                       <property name="bottomMargin">
+                        <number>50</number>
+                       </property>
+                       <property name="horizontalSpacing">
+                        <number>7</number>
+                       </property>
+                       <item row="0" column="0">
+                        <widget class="QPushButton" name="save_button">
+                         <property name="palette">
+                          <palette>
+                           <active>
+                            <colorrole role="WindowText">
+                             <brush brushstyle="SolidPattern">
+                              <color alpha="255">
+                               <red>143</red>
+                               <green>180</green>
+                               <blue>110</blue>
+                              </color>
+                             </brush>
+                            </colorrole>
+                            <colorrole role="Button">
+                             <brush brushstyle="SolidPattern">
+                              <color alpha="255">
+                               <red>24</red>
+                               <green>26</green>
+                               <blue>23</blue>
+                              </color>
+                             </brush>
+                            </colorrole>
+                            <colorrole role="Light">
+                             <brush brushstyle="SolidPattern">
+                              <color alpha="255">
+                               <red>58</red>
+                               <green>63</green>
+                               <blue>24</blue>
+                              </color>
+                             </brush>
+                            </colorrole>
+                            <colorrole role="Midlight">
+                             <brush brushstyle="SolidPattern">
+                              <color alpha="255">
+                               <red>48</red>
+                               <green>52</green>
+                               <blue>20</blue>
+                              </color>
+                             </brush>
+                            </colorrole>
+                            <colorrole role="Dark">
+                             <brush brushstyle="SolidPattern">
+                              <color alpha="255">
+                               <red>19</red>
+                               <green>21</green>
+                               <blue>8</blue>
+                              </color>
+                             </brush>
+                            </colorrole>
+                            <colorrole role="Mid">
+                             <brush brushstyle="SolidPattern">
+                              <color alpha="255">
+                               <red>26</red>
+                               <green>28</green>
+                               <blue>10</blue>
+                              </color>
+                             </brush>
+                            </colorrole>
+                            <colorrole role="Text">
+                             <brush brushstyle="SolidPattern">
+                              <color alpha="255">
+                               <red>143</red>
+                               <green>180</green>
+                               <blue>110</blue>
+                              </color>
+                             </brush>
+                            </colorrole>
+                            <colorrole role="BrightText">
+                             <brush brushstyle="SolidPattern">
+                              <color alpha="255">
+                               <red>255</red>
+                               <green>255</green>
+                               <blue>255</blue>
+                              </color>
+                             </brush>
+                            </colorrole>
+                            <colorrole role="ButtonText">
+                             <brush brushstyle="SolidPattern">
+                              <color alpha="255">
+                               <red>143</red>
+                               <green>180</green>
+                               <blue>110</blue>
+                              </color>
+                             </brush>
+                            </colorrole>
+                            <colorrole role="Base">
+                             <brush brushstyle="SolidPattern">
+                              <color alpha="255">
+                               <red>24</red>
+                               <green>26</green>
+                               <blue>23</blue>
+                              </color>
+                             </brush>
+                            </colorrole>
+                            <colorrole role="Window">
+                             <brush brushstyle="SolidPattern">
+                              <color alpha="255">
+                               <red>24</red>
+                               <green>26</green>
+                               <blue>23</blue>
+                              </color>
+                             </brush>
+                            </colorrole>
+                            <colorrole role="Shadow">
+                             <brush brushstyle="SolidPattern">
+                              <color alpha="255">
+                               <red>0</red>
+                               <green>0</green>
+                               <blue>0</blue>
+                              </color>
+                             </brush>
+                            </colorrole>
+                            <colorrole role="Highlight">
+                             <brush brushstyle="SolidPattern">
+                              <color alpha="255">
+                               <red>181</red>
+                               <green>192</green>
+                               <blue>208</blue>
+                              </color>
+                             </brush>
+                            </colorrole>
+                            <colorrole role="HighlightedText">
+                             <brush brushstyle="SolidPattern">
+                              <color alpha="255">
+                               <red>63</red>
+                               <green>63</green>
+                               <blue>63</blue>
+                              </color>
+                             </brush>
+                            </colorrole>
+                            <colorrole role="AlternateBase">
+                             <brush brushstyle="SolidPattern">
+                              <color alpha="255">
+                               <red>0</red>
+                               <green>0</green>
+                               <blue>0</blue>
+                              </color>
+                             </brush>
+                            </colorrole>
+                            <colorrole role="ToolTipBase">
+                             <brush brushstyle="SolidPattern">
+                              <color alpha="255">
+                               <red>255</red>
+                               <green>255</green>
+                               <blue>220</blue>
+                              </color>
+                             </brush>
+                            </colorrole>
+                            <colorrole role="ToolTipText">
+                             <brush brushstyle="SolidPattern">
+                              <color alpha="255">
+                               <red>0</red>
+                               <green>0</green>
+                               <blue>0</blue>
+                              </color>
+                             </brush>
+                            </colorrole>
+                            <colorrole role="PlaceholderText">
+                             <brush brushstyle="NoBrush">
+                              <color alpha="128">
+                               <red>143</red>
+                               <green>180</green>
+                               <blue>110</blue>
+                              </color>
+                             </brush>
+                            </colorrole>
+                           </active>
+                           <inactive>
+                            <colorrole role="WindowText">
+                             <brush brushstyle="SolidPattern">
+                              <color alpha="255">
+                               <red>143</red>
+                               <green>180</green>
+                               <blue>110</blue>
+                              </color>
+                             </brush>
+                            </colorrole>
+                            <colorrole role="Button">
+                             <brush brushstyle="SolidPattern">
+                              <color alpha="255">
+                               <red>24</red>
+                               <green>26</green>
+                               <blue>23</blue>
+                              </color>
+                             </brush>
+                            </colorrole>
+                            <colorrole role="Light">
+                             <brush brushstyle="SolidPattern">
+                              <color alpha="255">
+                               <red>58</red>
+                               <green>63</green>
+                               <blue>24</blue>
+                              </color>
+                             </brush>
+                            </colorrole>
+                            <colorrole role="Midlight">
+                             <brush brushstyle="SolidPattern">
+                              <color alpha="255">
+                               <red>48</red>
+                               <green>52</green>
+                               <blue>20</blue>
+                              </color>
+                             </brush>
+                            </colorrole>
+                            <colorrole role="Dark">
+                             <brush brushstyle="SolidPattern">
+                              <color alpha="255">
+                               <red>19</red>
+                               <green>21</green>
+                               <blue>8</blue>
+                              </color>
+                             </brush>
+                            </colorrole>
+                            <colorrole role="Mid">
+                             <brush brushstyle="SolidPattern">
+                              <color alpha="255">
+                               <red>26</red>
+                               <green>28</green>
+                               <blue>10</blue>
+                              </color>
+                             </brush>
+                            </colorrole>
+                            <colorrole role="Text">
+                             <brush brushstyle="SolidPattern">
+                              <color alpha="255">
+                               <red>143</red>
+                               <green>180</green>
+                               <blue>110</blue>
+                              </color>
+                             </brush>
+                            </colorrole>
+                            <colorrole role="BrightText">
+                             <brush brushstyle="SolidPattern">
+                              <color alpha="255">
+                               <red>255</red>
+                               <green>255</green>
+                               <blue>255</blue>
+                              </color>
+                             </brush>
+                            </colorrole>
+                            <colorrole role="ButtonText">
+                             <brush brushstyle="SolidPattern">
+                              <color alpha="255">
+                               <red>143</red>
+                               <green>180</green>
+                               <blue>110</blue>
+                              </color>
+                             </brush>
+                            </colorrole>
+                            <colorrole role="Base">
+                             <brush brushstyle="SolidPattern">
+                              <color alpha="255">
+                               <red>24</red>
+                               <green>26</green>
+                               <blue>23</blue>
+                              </color>
+                             </brush>
+                            </colorrole>
+                            <colorrole role="Window">
+                             <brush brushstyle="SolidPattern">
+                              <color alpha="255">
+                               <red>24</red>
+                               <green>26</green>
+                               <blue>23</blue>
+                              </color>
+                             </brush>
+                            </colorrole>
+                            <colorrole role="Shadow">
+                             <brush brushstyle="SolidPattern">
+                              <color alpha="255">
+                               <red>0</red>
+                               <green>0</green>
+                               <blue>0</blue>
+                              </color>
+                             </brush>
+                            </colorrole>
+                            <colorrole role="Highlight">
+                             <brush brushstyle="SolidPattern">
+                              <color alpha="255">
+                               <red>181</red>
+                               <green>192</green>
+                               <blue>208</blue>
+                              </color>
+                             </brush>
+                            </colorrole>
+                            <colorrole role="HighlightedText">
+                             <brush brushstyle="SolidPattern">
+                              <color alpha="255">
+                               <red>63</red>
+                               <green>63</green>
+                               <blue>63</blue>
+                              </color>
+                             </brush>
+                            </colorrole>
+                            <colorrole role="AlternateBase">
+                             <brush brushstyle="SolidPattern">
+                              <color alpha="255">
+                               <red>0</red>
+                               <green>0</green>
+                               <blue>0</blue>
+                              </color>
+                             </brush>
+                            </colorrole>
+                            <colorrole role="ToolTipBase">
+                             <brush brushstyle="SolidPattern">
+                              <color alpha="255">
+                               <red>255</red>
+                               <green>255</green>
+                               <blue>220</blue>
+                              </color>
+                             </brush>
+                            </colorrole>
+                            <colorrole role="ToolTipText">
+                             <brush brushstyle="SolidPattern">
+                              <color alpha="255">
+                               <red>0</red>
+                               <green>0</green>
+                               <blue>0</blue>
+                              </color>
+                             </brush>
+                            </colorrole>
+                            <colorrole role="PlaceholderText">
+                             <brush brushstyle="NoBrush">
+                              <color alpha="128">
+                               <red>143</red>
+                               <green>180</green>
+                               <blue>110</blue>
+                              </color>
+                             </brush>
+                            </colorrole>
+                           </inactive>
+                           <disabled>
+                            <colorrole role="WindowText">
+                             <brush brushstyle="SolidPattern">
+                              <color alpha="255">
+                               <red>143</red>
+                               <green>180</green>
+                               <blue>110</blue>
+                              </color>
+                             </brush>
+                            </colorrole>
+                            <colorrole role="Button">
+                             <brush brushstyle="SolidPattern">
+                              <color alpha="255">
+                               <red>24</red>
+                               <green>26</green>
+                               <blue>23</blue>
+                              </color>
+                             </brush>
+                            </colorrole>
+                            <colorrole role="Light">
+                             <brush brushstyle="SolidPattern">
+                              <color alpha="255">
+                               <red>58</red>
+                               <green>63</green>
+                               <blue>24</blue>
+                              </color>
+                             </brush>
+                            </colorrole>
+                            <colorrole role="Midlight">
+                             <brush brushstyle="SolidPattern">
+                              <color alpha="255">
+                               <red>48</red>
+                               <green>52</green>
+                               <blue>20</blue>
+                              </color>
+                             </brush>
+                            </colorrole>
+                            <colorrole role="Dark">
+                             <brush brushstyle="SolidPattern">
+                              <color alpha="255">
+                               <red>19</red>
+                               <green>21</green>
+                               <blue>8</blue>
+                              </color>
+                             </brush>
+                            </colorrole>
+                            <colorrole role="Mid">
+                             <brush brushstyle="SolidPattern">
+                              <color alpha="255">
+                               <red>26</red>
+                               <green>28</green>
+                               <blue>10</blue>
+                              </color>
+                             </brush>
+                            </colorrole>
+                            <colorrole role="Text">
+                             <brush brushstyle="SolidPattern">
+                              <color alpha="255">
+                               <red>143</red>
+                               <green>180</green>
+                               <blue>110</blue>
+                              </color>
+                             </brush>
+                            </colorrole>
+                            <colorrole role="BrightText">
+                             <brush brushstyle="SolidPattern">
+                              <color alpha="255">
+                               <red>255</red>
+                               <green>255</green>
+                               <blue>255</blue>
+                              </color>
+                             </brush>
+                            </colorrole>
+                            <colorrole role="ButtonText">
+                             <brush brushstyle="SolidPattern">
+                              <color alpha="255">
+                               <red>143</red>
+                               <green>180</green>
+                               <blue>110</blue>
+                              </color>
+                             </brush>
+                            </colorrole>
+                            <colorrole role="Base">
+                             <brush brushstyle="SolidPattern">
+                              <color alpha="255">
+                               <red>24</red>
+                               <green>26</green>
+                               <blue>23</blue>
+                              </color>
+                             </brush>
+                            </colorrole>
+                            <colorrole role="Window">
+                             <brush brushstyle="SolidPattern">
+                              <color alpha="255">
+                               <red>24</red>
+                               <green>26</green>
+                               <blue>23</blue>
+                              </color>
+                             </brush>
+                            </colorrole>
+                            <colorrole role="Shadow">
+                             <brush brushstyle="SolidPattern">
+                              <color alpha="255">
+                               <red>0</red>
+                               <green>0</green>
+                               <blue>0</blue>
+                              </color>
+                             </brush>
+                            </colorrole>
+                            <colorrole role="Highlight">
+                             <brush brushstyle="SolidPattern">
+                              <color alpha="255">
+                               <red>181</red>
+                               <green>192</green>
+                               <blue>208</blue>
+                              </color>
+                             </brush>
+                            </colorrole>
+                            <colorrole role="HighlightedText">
+                             <brush brushstyle="SolidPattern">
+                              <color alpha="255">
+                               <red>63</red>
+                               <green>63</green>
+                               <blue>63</blue>
+                              </color>
+                             </brush>
+                            </colorrole>
+                            <colorrole role="AlternateBase">
+                             <brush brushstyle="SolidPattern">
+                              <color alpha="255">
+                               <red>0</red>
+                               <green>0</green>
+                               <blue>0</blue>
+                              </color>
+                             </brush>
+                            </colorrole>
+                            <colorrole role="ToolTipBase">
+                             <brush brushstyle="SolidPattern">
+                              <color alpha="255">
+                               <red>255</red>
+                               <green>255</green>
+                               <blue>220</blue>
+                              </color>
+                             </brush>
+                            </colorrole>
+                            <colorrole role="ToolTipText">
+                             <brush brushstyle="SolidPattern">
+                              <color alpha="255">
+                               <red>0</red>
+                               <green>0</green>
+                               <blue>0</blue>
+                              </color>
+                             </brush>
+                            </colorrole>
+                            <colorrole role="PlaceholderText">
+                             <brush brushstyle="NoBrush">
+                              <color alpha="128">
+                               <red>143</red>
+                               <green>180</green>
+                               <blue>110</blue>
+                              </color>
+                             </brush>
+                            </colorrole>
+                           </disabled>
+                          </palette>
+                         </property>
+                         <property name="styleSheet">
+                          <string notr="true">QPushButton{
+	background-color: rgb(24, 26, 23);
+	border: 2px solid rgb(112, 143, 89);
+	border-radius: 15px;
+	color: rgb(143, 180, 110);
+    width: 130px; /* Postavite željenu širinu ovde */
+    height: 35px;
+}
+QPushButton:hover{
+	border: 3px solid rgb(143, 180, 110);
+	background-color: rgb(112, 144, 79);
+	color: rgb(59, 66, 71);
+}</string>
+                         </property>
+                         <property name="text">
+                          <string>Calculate</string>
+                         </property>
+                        </widget>
+                       </item>
+                      </layout>
+                     </widget>
+                    </item>
+                   </layout>
+                  </widget>
+                 </item>
+                 <item row="0" column="0">
+                  <widget class="QGroupBox" name="groupBox_18">
+                   <property name="styleSheet">
+                    <string notr="true">QGroupBox{
+	font: 11pt &quot;Consolas&quot;;
+	border: 2px solid rgb(112, 144, 89);
+	border-radius: 50px;
+	color: rgb(112, 144, 89);
+	background-color: rgb(30, 32, 29, 0.8);
+
+	}</string>
+                   </property>
+                   <property name="title">
+                    <string>Data entry</string>
+                   </property>
+                   <layout class="QGridLayout" name="gridLayout_71" rowstretch="0,0" columnstretch="0" rowminimumheight="0,0" columnminimumwidth="0">
+                    <property name="leftMargin">
+                     <number>11</number>
+                    </property>
+                    <property name="topMargin">
+                     <number>20</number>
+                    </property>
+                    <property name="rightMargin">
+                     <number>11</number>
+                    </property>
+                    <property name="bottomMargin">
+                     <number>7</number>
+                    </property>
+                    <property name="horizontalSpacing">
+                     <number>7</number>
+                    </property>
+                    <property name="verticalSpacing">
+                     <number>1</number>
+                    </property>
+                    <item row="0" column="0" alignment="Qt::AlignHCenter|Qt::AlignVCenter">
+                     <widget class="QFrame" name="frame_44">
+                      <property name="styleSheet">
+                       <string notr="true">QFrame{
+	background-color: rgb(24, 26, 23);
+
+}</string>
+                      </property>
+                      <property name="frameShape">
+                       <enum>QFrame::StyledPanel</enum>
+                      </property>
+                      <property name="frameShadow">
+                       <enum>QFrame::Raised</enum>
+                      </property>
+                      <layout class="QGridLayout" name="gridLayout_72">
+                       <property name="leftMargin">
+                        <number>0</number>
+                       </property>
+                       <property name="topMargin">
+                        <number>0</number>
+                       </property>
+                       <property name="rightMargin">
+                        <number>0</number>
+                       </property>
+                       <property name="bottomMargin">
+                        <number>0</number>
+                       </property>
+                       <property name="horizontalSpacing">
+                        <number>7</number>
+                       </property>
+                       <item row="0" column="0">
+                        <widget class="QFrame" name="frame_45">
+                         <property name="sizePolicy">
+                          <sizepolicy hsizetype="Preferred" vsizetype="Preferred">
+                           <horstretch>0</horstretch>
+                           <verstretch>0</verstretch>
+                          </sizepolicy>
+                         </property>
+                         <property name="styleSheet">
+                          <string notr="true">QFrame{
+	background-color: rgb(24, 26, 23);
+}</string>
+                         </property>
+                         <property name="frameShape">
+                          <enum>QFrame::StyledPanel</enum>
+                         </property>
+                         <property name="frameShadow">
+                          <enum>QFrame::Raised</enum>
+                         </property>
+                         <property name="lineWidth">
+                          <number>1</number>
+                         </property>
+                         <layout class="QGridLayout" name="gridLayout_73">
+                          <item row="1" column="0">
+                           <layout class="QHBoxLayout" name="horizontalLayout_41" stretch="1,1">
+                            <property name="spacing">
+                             <number>20</number>
+                            </property>
+                            <property name="bottomMargin">
+                             <number>5</number>
+                            </property>
+                            <item>
+                             <widget class="QLabel" name="label_46">
+                              <property name="styleSheet">
+                               <string notr="true">color: rgb(143, 180, 110);
+background-color: rgba(98, 126, 82, 0);</string>
+                              </property>
+                              <property name="text">
+                               <string>Weight [kg]</string>
+                              </property>
+                             </widget>
+                            </item>
+                            <item>
+                             <widget class="QLineEdit" name="weightInput">
+                              <property name="styleSheet">
+                               <string notr="true">QLineEdit{
+	
+	background-color: rgb(59, 66, 71);
+	font: 11pt &quot;Consolas&quot;;
+	border: 2px solid rgb(59, 66, 71);
+	border-radius: 15px;
+	color: rgb(143, 180, 110);
+    width: 100px;
+    height: 30px;
+	}
+QLineEdit:hover{
+	border: 2px solid rgb(112, 144, 89);
+	}</string>
+                              </property>
+                              <property name="text">
+                               <string/>
+                              </property>
+                              <property name="alignment">
+                               <set>Qt::AlignCenter</set>
+                              </property>
+                              <property name="readOnly">
+                               <bool>false</bool>
+                              </property>
+                             </widget>
+                            </item>
+                           </layout>
+                          </item>
+                          <item row="2" column="0">
+                           <layout class="QHBoxLayout" name="horizontalLayout_42" stretch="1,1">
+                            <property name="spacing">
+                             <number>20</number>
+                            </property>
+                            <property name="leftMargin">
+                             <number>0</number>
+                            </property>
+                            <property name="bottomMargin">
+                             <number>0</number>
+                            </property>
+                            <item>
+                             <widget class="QLabel" name="label_47">
+                              <property name="styleSheet">
+                               <string notr="true">color: rgb(143, 180, 110);
+background-color: rgba(98, 126, 82, 0);</string>
+                              </property>
+                              <property name="text">
+                               <string>Dose [MBq]</string>
+                              </property>
+                             </widget>
+                            </item>
+                            <item>
+                             <widget class="QLineEdit" name="doseInput">
+                              <property name="styleSheet">
+                               <string notr="true">QLineEdit{
+	
+	background-color: rgb(59, 66, 71);
+	font: 11pt &quot;Consolas&quot;;
+	border: 2px solid rgb(59, 66, 71);
+	border-radius: 15px;
+	color: rgb(143, 180, 110);
+    width: 100px;
+    height: 30px;
+	}
+QLineEdit:hover{
+	border: 2px solid rgb(112, 144, 89);
+	}</string>
+                              </property>
+                              <property name="text">
+                               <string/>
+                              </property>
+                              <property name="alignment">
+                               <set>Qt::AlignCenter</set>
+                              </property>
+                             </widget>
+                            </item>
+                           </layout>
+                          </item>
+                          <item row="0" column="0">
+                           <layout class="QHBoxLayout" name="horizontalLayout_40" stretch="1,1">
+                            <property name="spacing">
+                             <number>20</number>
+                            </property>
+                            <property name="topMargin">
+                             <number>5</number>
+                            </property>
+                            <property name="rightMargin">
+                             <number>0</number>
+                            </property>
+                            <property name="bottomMargin">
+                             <number>5</number>
+                            </property>
+                            <item>
+                             <widget class="QLabel" name="label_45">
+                              <property name="styleSheet">
+                               <string notr="true">color: rgb(143, 180, 110);
+background-color: rgba(98, 126, 82, 0);</string>
+                              </property>
+                              <property name="text">
+                               <string>Height [cm]</string>
+                              </property>
+                             </widget>
+                            </item>
+                            <item>
+                             <widget class="QLineEdit" name="heightInput">
+                              <property name="enabled">
+                               <bool>true</bool>
+                              </property>
+                              <property name="styleSheet">
+                               <string notr="true">QLineEdit{
+	
+	background-color: rgb(59, 66, 71);
+	font: 11pt &quot;Consolas&quot;;
+	border: 2px solid rgb(59, 66, 71);
+	border-radius: 15px;
+	color: rgb(143, 180, 110);
+    width: 100px;
+    height: 30px;
+	}
+QLineEdit:hover{
+	border: 2px solid rgb(112, 144, 89);
+	}</string>
+                              </property>
+                              <property name="text">
+                               <string/>
+                              </property>
+                              <property name="maxLength">
+                               <number>32767</number>
+                              </property>
+                              <property name="alignment">
+                               <set>Qt::AlignCenter</set>
+                              </property>
+                              <property name="readOnly">
+                               <bool>false</bool>
+                              </property>
+                             </widget>
+                            </item>
+                           </layout>
+                          </item>
+                         </layout>
+                        </widget>
+                       </item>
+                      </layout>
+                     </widget>
+                    </item>
+                    <item row="1" column="0" alignment="Qt::AlignHCenter|Qt::AlignVCenter">
+                     <widget class="QFrame" name="frame_46">
+                      <property name="styleSheet">
+                       <string notr="true">QFrame{
+	background-color: rgb(24, 26, 23);
+}</string>
+                      </property>
+                      <property name="frameShape">
+                       <enum>QFrame::StyledPanel</enum>
+                      </property>
+                      <property name="frameShadow">
+                       <enum>QFrame::Raised</enum>
+                      </property>
+                      <layout class="QGridLayout" name="gridLayout_74">
+                       <property name="leftMargin">
+                        <number>1</number>
+                       </property>
+                       <property name="topMargin">
+                        <number>1</number>
+                       </property>
+                       <property name="rightMargin">
+                        <number>1</number>
+                       </property>
+                       <property name="bottomMargin">
+                        <number>1</number>
+                       </property>
+                       <property name="verticalSpacing">
+                        <number>2</number>
+                       </property>
+                       <item row="0" column="0" alignment="Qt::AlignHCenter|Qt::AlignVCenter">
+                        <widget class="QFrame" name="frame_47">
+                         <property name="frameShape">
+                          <enum>QFrame::StyledPanel</enum>
+                         </property>
+                         <property name="frameShadow">
+                          <enum>QFrame::Raised</enum>
+                         </property>
+                         <layout class="QGridLayout" name="gridLayout_75" columnstretch="0">
+                          <property name="leftMargin">
+                           <number>11</number>
+                          </property>
+                          <property name="topMargin">
+                           <number>5</number>
+                          </property>
+                          <property name="bottomMargin">
+                           <number>12</number>
+                          </property>
+                          <property name="spacing">
+                           <number>7</number>
+                          </property>
+                          <item row="0" column="0">
+                           <layout class="QGridLayout" name="gridLayout_76" columnstretch="0" rowminimumheight="0,0" columnminimumwidth="0">
+                            <property name="horizontalSpacing">
+                             <number>5</number>
+                            </property>
+                            <property name="verticalSpacing">
+                             <number>4</number>
+                            </property>
+                            <item row="0" column="0">
+                             <widget class="QLabel" name="label_48">
+                              <property name="sizePolicy">
+                               <sizepolicy hsizetype="Preferred" vsizetype="Preferred">
+                                <horstretch>11</horstretch>
+                                <verstretch>0</verstretch>
+                               </sizepolicy>
+                              </property>
+                              <property name="styleSheet">
+                               <string notr="true">color: rgb(143, 180, 110);
+background-color: rgba(98, 126, 82, 0);</string>
+                              </property>
+                              <property name="text">
+                               <string>SUV threshold</string>
+                              </property>
+                              <property name="alignment">
+                               <set>Qt::AlignCenter</set>
+                              </property>
+                             </widget>
+                            </item>
+                            <item row="1" column="0" alignment="Qt::AlignHCenter|Qt::AlignVCenter">
+                             <widget class="QLineEdit" name="suvThreshold_2">
+                              <property name="styleSheet">
+                               <string notr="true">QLineEdit{
+	
+	background-color: rgb(59, 66, 71);
+	font: 11pt &quot;Consolas&quot;;
+	border: 2px solid rgb(59, 66, 71);
+	border-radius: 15px;
+	color: rgb(143, 180, 110);
+    width: 50px;
+    height: 30px;
+	}
+QLineEdit:hover{
+	border: 2px solid rgb(112, 144, 89);
+	}</string>
+                              </property>
+                              <property name="text">
+                               <string/>
+                              </property>
+                              <property name="alignment">
+                               <set>Qt::AlignCenter</set>
+                              </property>
+                             </widget>
+                            </item>
+                           </layout>
+                          </item>
+                         </layout>
+                        </widget>
+                       </item>
+                       <item row="1" column="0">
+                        <widget class="QFrame" name="frame_48">
+                         <property name="frameShape">
+                          <enum>QFrame::StyledPanel</enum>
+                         </property>
+                         <property name="frameShadow">
+                          <enum>QFrame::Raised</enum>
+                         </property>
+                         <layout class="QGridLayout" name="gridLayout_77">
+                          <property name="topMargin">
+                           <number>3</number>
+                          </property>
+                          <item row="0" column="0">
+                           <widget class="QGroupBox" name="groupBox_19">
+                            <property name="styleSheet">
+                             <string notr="true">QGroupBox{
+	font: 11pt &quot;Consolas&quot;;
+	border: 2px solid rgb(112, 143, 89);
+	border-radius: 15px;
+	color: rgb(112, 143, 89);
+	background-color: rgba(98, 126, 82, 0);
+	}</string>
+                            </property>
+                            <property name="title">
+                             <string>Gender</string>
+                            </property>
+                            <layout class="QGridLayout" name="gridLayout_78" columnstretch="1,1" columnminimumwidth="0,0">
+                             <property name="topMargin">
+                              <number>27</number>
+                             </property>
+                             <property name="rightMargin">
+                              <number>11</number>
+                             </property>
+                             <property name="bottomMargin">
+                              <number>18</number>
+                             </property>
+                             <property name="spacing">
+                              <number>7</number>
+                             </property>
+                             <item row="0" column="0">
+                              <widget class="QRadioButton" name="genderM">
+                               <property name="enabled">
+                                <bool>true</bool>
+                               </property>
+                               <property name="styleSheet">
+                                <string notr="true">QRadioButton{
+	color: rgb(143, 180, 110);
+	background-color: rgba(98, 126, 82, 0);
+}
+</string>
+                               </property>
+                               <property name="text">
+                                <string>M</string>
+                               </property>
+                               <property name="checkable">
+                                <bool>true</bool>
+                               </property>
+                               <property name="checked">
+                                <bool>true</bool>
+                               </property>
+                              </widget>
+                             </item>
+                             <item row="0" column="1">
+                              <widget class="QRadioButton" name="genderW">
+                               <property name="enabled">
+                                <bool>true</bool>
+                               </property>
+                               <property name="styleSheet">
+                                <string notr="true">QRadioButton{
+	color: rgb(143, 180, 110);
+	background-color: rgba(98, 126, 82, 0);
+
+}
+QRadioButton:hover{
+	selection-color:rgb(249, 117, 80);
+}</string>
+                               </property>
+                               <property name="text">
+                                <string>F</string>
+                               </property>
+                               <property name="checkable">
+                                <bool>true</bool>
+                               </property>
+                              </widget>
+                             </item>
+                            </layout>
+                           </widget>
+                          </item>
+                         </layout>
+                        </widget>
+                       </item>
+                      </layout>
+                     </widget>
+                    </item>
+                   </layout>
+                  </widget>
+                 </item>
+                </layout>
+               </widget>
+              </item>
+             </layout>
+            </widget>
+            <widget class="QWidget" name="tab_2">
+             <attribute name="title">
+              <string>Image Tools</string>
+             </attribute>
+             <layout class="QGridLayout" name="gridLayout_9">
+              <item row="0" column="0">
+               <widget class="QFrame" name="frame_7">
+                <property name="frameShape">
+                 <enum>QFrame::StyledPanel</enum>
+                </property>
+                <property name="frameShadow">
+                 <enum>QFrame::Raised</enum>
+                </property>
+                <layout class="QGridLayout" name="gridLayout_7">
+                 <property name="leftMargin">
+                  <number>11</number>
+                 </property>
+                 <property name="topMargin">
+                  <number>11</number>
+                 </property>
+                 <item row="0" column="0">
+                  <widget class="QGroupBox" name="groupBox_20">
+                   <property name="styleSheet">
+                    <string notr="true">QGroupBox{
+	font: 11pt &quot;Consolas&quot;;
+	border: 2px solid rgb(112, 144, 89);
+	border-radius: 50px;
+	color: rgb(112, 144, 89);
+	background-color: rgb(30, 32, 29, 0.8);
+
+	}</string>
+                   </property>
+                   <property name="title">
+                    <string>Image Threshold</string>
+                   </property>
+                   <layout class="QGridLayout" name="gridLayout_12">
+                    <property name="leftMargin">
+                     <number>11</number>
+                    </property>
+                    <property name="topMargin">
+                     <number>11</number>
+                    </property>
+                    <property name="rightMargin">
+                     <number>11</number>
+                    </property>
+                    <property name="bottomMargin">
+                     <number>22</number>
+                    </property>
+                    <property name="horizontalSpacing">
+                     <number>35</number>
+                    </property>
+                    <property name="verticalSpacing">
+                     <number>7</number>
+                    </property>
+                    <item row="0" column="0" colspan="2">
+                     <layout class="QHBoxLayout" name="horizontalLayout_2">
+                      <property name="spacing">
+                       <number>33</number>
+                      </property>
+                      <property name="leftMargin">
+                       <number>15</number>
+                      </property>
+                      <property name="topMargin">
+                       <number>28</number>
+                      </property>
+                      <item>
+                       <widget class="QFrame" name="frame_8">
+                        <property name="styleSheet">
+                         <string notr="true">
+	background-color: rgb(30, 32, 29, 0);</string>
+                        </property>
+                        <property name="frameShape">
+                         <enum>QFrame::StyledPanel</enum>
+                        </property>
+                        <property name="frameShadow">
+                         <enum>QFrame::Raised</enum>
+                        </property>
+                        <layout class="QGridLayout" name="gridLayout_10">
+                         <property name="rightMargin">
+                          <number>33</number>
+                         </property>
+                         <item row="0" column="0">
+                          <widget class="QLabel" name="label">
+                           <property name="styleSheet">
+                            <string notr="true">color: rgb(143, 180, 110);
+background-color: rgba(98, 126, 82, 0);</string>
+                           </property>
+                           <property name="text">
+                            <string>Window Width</string>
+                           </property>
+                          </widget>
+                         </item>
+                         <item row="1" column="0">
+                          <widget class="QSlider" name="horizontalSlider_2">
+                           <property name="styleSheet">
+                            <string notr="true">QSlider::handle:horizontal {
+    background: rgb(143, 180, 110);
+    border: 2px solid  rgb(112, 144, 89); 
+    width: 20px; /* Širina handle-a */
+    height: 20px; /* Visina handle-a */
+    border-radius: 3px; /* Zaobljavanje ivica handle-a */
+}</string>
+                           </property>
+                           <property name="orientation">
+                            <enum>Qt::Horizontal</enum>
+                           </property>
+                           <property name="invertedAppearance">
+                            <bool>false</bool>
+                           </property>
+                           <property name="invertedControls">
+                            <bool>false</bool>
+                           </property>
+                           <property name="tickPosition">
+                            <enum>QSlider::TicksBothSides</enum>
+                           </property>
+                           <property name="tickInterval">
+                            <number>7</number>
+                           </property>
+                          </widget>
+                         </item>
+                        </layout>
+                       </widget>
+                      </item>
+                      <item>
+                       <widget class="QFrame" name="frame_9">
+                        <property name="styleSheet">
+                         <string notr="true">
+	background-color: rgb(30, 32, 29, 0);</string>
+                        </property>
+                        <property name="frameShape">
+                         <enum>QFrame::StyledPanel</enum>
+                        </property>
+                        <property name="frameShadow">
+                         <enum>QFrame::Raised</enum>
+                        </property>
+                        <layout class="QGridLayout" name="gridLayout_11">
+                         <property name="rightMargin">
+                          <number>33</number>
+                         </property>
+                         <item row="0" column="0">
+                          <widget class="QLabel" name="label_2">
+                           <property name="styleSheet">
+                            <string notr="true">color: rgb(143, 180, 110);
+background-color: rgba(98, 126, 82, 0);</string>
+                           </property>
+                           <property name="text">
+                            <string>Window Level</string>
+                           </property>
+                          </widget>
+                         </item>
+                         <item row="1" column="0">
+                          <widget class="QSlider" name="horizontalSlider">
+                           <property name="styleSheet">
+                            <string notr="true">QSlider::handle:horizontal {
+    background: rgb(143, 180, 110);
+    border: 2px solid  rgb(112, 144, 89); 
+    width: 20px; /* Širina handle-a */
+    height: 20px; /* Visina handle-a */
+    border-radius: 3px; /* Zaobljavanje ivica handle-a */
+}</string>
+                           </property>
+                           <property name="orientation">
+                            <enum>Qt::Horizontal</enum>
+                           </property>
+                           <property name="tickPosition">
+                            <enum>QSlider::TicksBothSides</enum>
+                           </property>
+                           <property name="tickInterval">
+                            <number>7</number>
+                           </property>
+                          </widget>
+                         </item>
+                        </layout>
+                       </widget>
+                      </item>
+                     </layout>
+                    </item>
+                    <item row="1" column="0" colspan="2" alignment="Qt::AlignHCenter|Qt::AlignVCenter">
+                     <widget class="QFrame" name="frame_10">
+                      <property name="styleSheet">
+                       <string notr="true">background-color: rgb(30, 32, 29, 0);</string>
+                      </property>
+                      <property name="frameShape">
+                       <enum>QFrame::StyledPanel</enum>
+                      </property>
+                      <property name="frameShadow">
+                       <enum>QFrame::Raised</enum>
+                      </property>
+                      <layout class="QGridLayout" name="gridLayout_13" rowstretch="0">
+                       <property name="leftMargin">
+                        <number>2</number>
+                       </property>
+                       <property name="topMargin">
+                        <number>0</number>
+                       </property>
+                       <property name="rightMargin">
+                        <number>15</number>
+                       </property>
+                       <property name="bottomMargin">
+                        <number>0</number>
+                       </property>
+                       <property name="spacing">
+                        <number>0</number>
+                       </property>
+                       <item row="0" column="0">
+                        <layout class="QHBoxLayout" name="horizontalLayout" stretch="0,1">
+                         <property name="spacing">
+                          <number>18</number>
+                         </property>
+                         <property name="leftMargin">
+                          <number>34</number>
+                         </property>
+                         <property name="topMargin">
+                          <number>2</number>
+                         </property>
+                         <property name="rightMargin">
+                          <number>10</number>
+                         </property>
+                         <property name="bottomMargin">
+                          <number>0</number>
+                         </property>
+                         <item>
+                          <widget class="QCheckBox" name="checkBox">
+                           <property name="styleSheet">
+                            <string notr="true">QCheckBox{
+color: rgb(143, 180, 110);
+background-color: rgba(98, 126, 82, 0);
+font: 11pt &quot;Consolas&quot;;
+}
+
+QCheckBox::indicator {
+    width: 20px; /* Širina indikator-a */
+    height: 20px; /* Visina indikator-a */
+    background-color: rgb(59, 66, 71); 
+    border: 1.5px solid rgb(143, 180, 110); /* Boja ivice neizabranog checkbox-a */
+    border-radius: 7px; /* Zaobljavanje ivica */
+}
+
+QCheckBox::indicator:checked {
+    background-color: rgb(112, 144, 89); /* Boja pozadine izabranog checkbox-a 
+}</string>
+                           </property>
+                           <property name="text">
+                            <string>PET</string>
+                           </property>
+                          </widget>
+                         </item>
+                         <item>
+                          <widget class="QCheckBox" name="checkBox_2">
+                           <property name="styleSheet">
+                            <string notr="true">QCheckBox{
+color: rgb(143, 180, 110);
+background-color: rgba(98, 126, 82, 0);
+font: 11pt &quot;Consolas&quot;;
+}
+
+QCheckBox::indicator {
+    width: 20px; /* Širina indikator-a */
+    height: 20px; /* Visina indikator-a */
+    background-color: rgb(59, 66, 71); 
+    border: 1.5px solid rgb(143, 180, 110); /* Boja ivice neizabranog checkbox-a */
+    border-radius: 7px; /* Zaobljavanje ivica */
+}
+
+QCheckBox::indicator:checked {
+    background-color: rgb(112, 144, 89); /* Boja pozadine izabranog checkbox-a 
+}</string>
+                           </property>
+                           <property name="text">
+                            <string>CT</string>
+                           </property>
+                          </widget>
+                         </item>
+                        </layout>
+                       </item>
+                      </layout>
+                     </widget>
+                    </item>
+                    <item row="2" column="0" alignment="Qt::AlignHCenter|Qt::AlignVCenter">
+                     <widget class="QFrame" name="frame_49">
+                      <property name="sizePolicy">
+                       <sizepolicy hsizetype="Preferred" vsizetype="Preferred">
+                        <horstretch>0</horstretch>
+                        <verstretch>0</verstretch>
+                       </sizepolicy>
+                      </property>
+                      <property name="styleSheet">
+                       <string notr="true">QFrame{
+	background-color: rgb(24, 26, 23);
+}</string>
+                      </property>
+                      <property name="frameShape">
+                       <enum>QFrame::StyledPanel</enum>
+                      </property>
+                      <property name="frameShadow">
+                       <enum>QFrame::Raised</enum>
+                      </property>
+                      <property name="lineWidth">
+                       <number>1</number>
+                      </property>
+                      <layout class="QGridLayout" name="gridLayout_8">
+                       <property name="leftMargin">
+                        <number>11</number>
+                       </property>
+                       <item row="2" column="0">
+                        <layout class="QHBoxLayout" name="horizontalLayout_50" stretch="1,0">
+                         <property name="spacing">
+                          <number>7</number>
+                         </property>
+                         <property name="leftMargin">
+                          <number>0</number>
+                         </property>
+                         <property name="topMargin">
+                          <number>5</number>
+                         </property>
+                         <property name="rightMargin">
+                          <number>14</number>
+                         </property>
+                         <property name="bottomMargin">
+                          <number>5</number>
+                         </property>
+                         <item>
+                          <widget class="QLabel" name="label_56">
+                           <property name="styleSheet">
+                            <string notr="true">color: rgb(143, 180, 110);
+background-color: rgba(98, 126, 82, 0);</string>
+                           </property>
+                           <property name="text">
+                            <string> Step</string>
+                           </property>
+                          </widget>
+                         </item>
+                         <item>
+                          <widget class="QLineEdit" name="step_2">
+                           <property name="styleSheet">
+                            <string notr="true">QLineEdit{
+	
+	background-color: rgb(59, 66, 71);
+	font: 11pt &quot;Consolas&quot;;
+	border: 2px solid rgb(59, 66, 71);
+	border-radius: 15px;
+	color: rgb(143, 180, 110);
+    width: 70px;
+    height: 30px;
+	}
+QLineEdit:hover{
+	border: 2px solid rgb(112, 144, 89);
+	}</string>
+                           </property>
+                           <property name="text">
+                            <string/>
+                           </property>
+                           <property name="alignment">
+                            <set>Qt::AlignCenter</set>
+                           </property>
+                          </widget>
+                         </item>
+                        </layout>
+                       </item>
+                       <item row="1" column="0">
+                        <layout class="QHBoxLayout" name="horizontalLayout_49" stretch="1,0">
+                         <property name="spacing">
+                          <number>7</number>
+                         </property>
+                         <property name="topMargin">
+                          <number>5</number>
+                         </property>
+                         <property name="rightMargin">
+                          <number>14</number>
+                         </property>
+                         <property name="bottomMargin">
+                          <number>5</number>
+                         </property>
+                         <item>
+                          <widget class="QLabel" name="label_55">
+                           <property name="styleSheet">
+                            <string notr="true">color: rgb(143, 180, 110);
+background-color: rgba(98, 126, 82, 0);</string>
+                           </property>
+                           <property name="text">
+                            <string> Value</string>
+                           </property>
+                          </widget>
+                         </item>
+                         <item>
+                          <widget class="QLineEdit" name="value_2">
+                           <property name="styleSheet">
+                            <string notr="true">QLineEdit{
+	
+	background-color: rgb(59, 66, 71);
+	font: 11pt &quot;Consolas&quot;;
+	border: 2px solid rgb(59, 66, 71);
+	border-radius: 15px;
+	color: rgb(143, 180, 110);
+    width: 70px;
+    height: 30px;
+	}
+QLineEdit:hover{
+	border: 2px solid rgb(112, 144, 89);
+	}</string>
+                           </property>
+                           <property name="text">
+                            <string/>
+                           </property>
+                           <property name="alignment">
+                            <set>Qt::AlignCenter</set>
+                           </property>
+                           <property name="readOnly">
+                            <bool>false</bool>
+                           </property>
+                          </widget>
+                         </item>
+                        </layout>
+                       </item>
+                       <item row="0" column="0">
+                        <layout class="QHBoxLayout" name="horizontalLayout_51" stretch="0,1,0">
+                         <property name="spacing">
+                          <number>7</number>
+                         </property>
+                         <property name="leftMargin">
+                          <number>0</number>
+                         </property>
+                         <property name="topMargin">
+                          <number>5</number>
+                         </property>
+                         <property name="rightMargin">
+                          <number>14</number>
+                         </property>
+                         <property name="bottomMargin">
+                          <number>5</number>
+                         </property>
+                         <item>
+                          <widget class="QLineEdit" name="range_2_id1">
+                           <property name="enabled">
+                            <bool>true</bool>
+                           </property>
+                           <property name="styleSheet">
+                            <string notr="true">QLineEdit{
+	
+	background-color: rgb(59, 66, 71);
+	font: 11pt &quot;Consolas&quot;;
+	border: 2px solid rgb(59, 66, 71);
+	border-radius: 15px;
+	color: rgb(143, 180, 110);
+    width: 70px;
+    height: 30px;
+	}
+QLineEdit:hover{
+	border: 2px solid rgb(112, 144, 89);
+	}</string>
+                           </property>
+                           <property name="text">
+                            <string/>
+                           </property>
+                           <property name="maxLength">
+                            <number>32767</number>
+                           </property>
+                           <property name="alignment">
+                            <set>Qt::AlignCenter</set>
+                           </property>
+                           <property name="readOnly">
+                            <bool>false</bool>
+                           </property>
+                          </widget>
+                         </item>
+                         <item>
+                          <widget class="QLabel" name="label_57">
+                           <property name="styleSheet">
+                            <string notr="true">color: rgb(143, 180, 110);
+background-color: rgba(98, 126, 82, 0);</string>
+                           </property>
+                           <property name="text">
+                            <string>Range</string>
+                           </property>
+                          </widget>
+                         </item>
+                         <item>
+                          <widget class="QLineEdit" name="range_2_id2">
+                           <property name="enabled">
+                            <bool>true</bool>
+                           </property>
+                           <property name="styleSheet">
+                            <string notr="true">QLineEdit{
+	
+	background-color: rgb(59, 66, 71);
+	font: 11pt &quot;Consolas&quot;;
+	border: 2px solid rgb(59, 66, 71);
+	border-radius: 15px;
+	color: rgb(143, 180, 110);
+    width: 70px;
+    height: 30px;
+	}
+QLineEdit:hover{
+	border: 2px solid rgb(112, 144, 89);
+	}</string>
+                           </property>
+                           <property name="text">
+                            <string/>
+                           </property>
+                           <property name="maxLength">
+                            <number>32767</number>
+                           </property>
+                           <property name="alignment">
+                            <set>Qt::AlignCenter</set>
+                           </property>
+                           <property name="readOnly">
+                            <bool>false</bool>
+                           </property>
+                          </widget>
+                         </item>
+                        </layout>
+                       </item>
+                      </layout>
+                     </widget>
+                    </item>
+                    <item row="2" column="1" alignment="Qt::AlignHCenter|Qt::AlignVCenter">
+                     <widget class="QFrame" name="frame_50">
+                      <property name="sizePolicy">
+                       <sizepolicy hsizetype="Preferred" vsizetype="Preferred">
+                        <horstretch>0</horstretch>
+                        <verstretch>0</verstretch>
+                       </sizepolicy>
+                      </property>
+                      <property name="styleSheet">
+                       <string notr="true">QFrame{
+	background-color: rgb(24, 26, 23);
+}</string>
+                      </property>
+                      <property name="frameShape">
+                       <enum>QFrame::StyledPanel</enum>
+                      </property>
+                      <property name="frameShadow">
+                       <enum>QFrame::Raised</enum>
+                      </property>
+                      <property name="lineWidth">
+                       <number>1</number>
+                      </property>
+                      <layout class="QGridLayout" name="gridLayout_14">
+                       <item row="0" column="0">
+                        <layout class="QHBoxLayout" name="horizontalLayout_54" stretch="0,1,0">
+                         <property name="spacing">
+                          <number>7</number>
+                         </property>
+                         <property name="topMargin">
+                          <number>5</number>
+                         </property>
+                         <property name="rightMargin">
+                          <number>14</number>
+                         </property>
+                         <property name="bottomMargin">
+                          <number>5</number>
+                         </property>
+                         <item>
+                          <widget class="QLineEdit" name="range_id1">
+                           <property name="enabled">
+                            <bool>true</bool>
+                           </property>
+                           <property name="styleSheet">
+                            <string notr="true">QLineEdit{
+	
+	background-color: rgb(59, 66, 71);
+	font: 11pt &quot;Consolas&quot;;
+	border: 2px solid rgb(59, 66, 71);
+	border-radius: 15px;
+	color: rgb(143, 180, 110);
+    width: 70px;
+    height: 30px;
+	}
+QLineEdit:hover{
+	border: 2px solid rgb(112, 144, 89);
+	}</string>
+                           </property>
+                           <property name="text">
+                            <string/>
+                           </property>
+                           <property name="maxLength">
+                            <number>32767</number>
+                           </property>
+                           <property name="alignment">
+                            <set>Qt::AlignCenter</set>
+                           </property>
+                           <property name="readOnly">
+                            <bool>false</bool>
+                           </property>
+                          </widget>
+                         </item>
+                         <item>
+                          <widget class="QLabel" name="label_60">
+                           <property name="styleSheet">
+                            <string notr="true">color: rgb(143, 180, 110);
+background-color: rgba(98, 126, 82, 0);</string>
+                           </property>
+                           <property name="text">
+                            <string>Range</string>
+                           </property>
+                          </widget>
+                         </item>
+                         <item>
+                          <widget class="QLineEdit" name="range_id2">
+                           <property name="enabled">
+                            <bool>true</bool>
+                           </property>
+                           <property name="styleSheet">
+                            <string notr="true">QLineEdit{
+	
+	background-color: rgb(59, 66, 71);
+	font: 11pt &quot;Consolas&quot;;
+	border: 2px solid rgb(59, 66, 71);
+	border-radius: 15px;
+	color: rgb(143, 180, 110);
+    width: 70px;
+    height: 30px;
+	}
+QLineEdit:hover{
+	border: 2px solid rgb(112, 144, 89);
+	}</string>
+                           </property>
+                           <property name="text">
+                            <string/>
+                           </property>
+                           <property name="maxLength">
+                            <number>32767</number>
+                           </property>
+                           <property name="alignment">
+                            <set>Qt::AlignCenter</set>
+                           </property>
+                           <property name="readOnly">
+                            <bool>false</bool>
+                           </property>
+                          </widget>
+                         </item>
+                        </layout>
+                       </item>
+                       <item row="1" column="0">
+                        <layout class="QHBoxLayout" name="horizontalLayout_52" stretch="1,0">
+                         <property name="spacing">
+                          <number>7</number>
+                         </property>
+                         <property name="topMargin">
+                          <number>5</number>
+                         </property>
+                         <property name="rightMargin">
+                          <number>14</number>
+                         </property>
+                         <property name="bottomMargin">
+                          <number>5</number>
+                         </property>
+                         <item>
+                          <widget class="QLabel" name="label_58">
+                           <property name="styleSheet">
+                            <string notr="true">color: rgb(143, 180, 110);
+background-color: rgba(98, 126, 82, 0);</string>
+                           </property>
+                           <property name="text">
+                            <string> Value</string>
+                           </property>
+                          </widget>
+                         </item>
+                         <item>
+                          <widget class="QLineEdit" name="value">
+                           <property name="styleSheet">
+                            <string notr="true">QLineEdit{
+	
+	background-color: rgb(59, 66, 71);
+	font: 11pt &quot;Consolas&quot;;
+	border: 2px solid rgb(59, 66, 71);
+	border-radius: 15px;
+	color: rgb(143, 180, 110);
+    width: 70px;
+    height: 30px;
+	}
+QLineEdit:hover{
+	border: 2px solid rgb(112, 144, 89);
+	}</string>
+                           </property>
+                           <property name="text">
+                            <string/>
+                           </property>
+                           <property name="alignment">
+                            <set>Qt::AlignCenter</set>
+                           </property>
+                           <property name="readOnly">
+                            <bool>false</bool>
+                           </property>
+                          </widget>
+                         </item>
+                        </layout>
+                       </item>
+                       <item row="2" column="0">
+                        <layout class="QHBoxLayout" name="horizontalLayout_53" stretch="1,0">
+                         <property name="spacing">
+                          <number>7</number>
+                         </property>
+                         <property name="leftMargin">
+                          <number>0</number>
+                         </property>
+                         <property name="topMargin">
+                          <number>5</number>
+                         </property>
+                         <property name="rightMargin">
+                          <number>14</number>
+                         </property>
+                         <property name="bottomMargin">
+                          <number>5</number>
+                         </property>
+                         <item>
+                          <widget class="QLabel" name="label_59">
+                           <property name="styleSheet">
+                            <string notr="true">color: rgb(143, 180, 110);
+background-color: rgba(98, 126, 82, 0);</string>
+                           </property>
+                           <property name="text">
+                            <string> Step</string>
+                           </property>
+                          </widget>
+                         </item>
+                         <item>
+                          <widget class="QLineEdit" name="step">
+                           <property name="styleSheet">
+                            <string notr="true">QLineEdit{
+	
+	background-color: rgb(59, 66, 71);
+	font: 11pt &quot;Consolas&quot;;
+	border: 2px solid rgb(59, 66, 71);
+	border-radius: 15px;
+	color: rgb(143, 180, 110);
+    width: 70px;
+    height: 30px;
+	}
+QLineEdit:hover{
+	border: 2px solid rgb(112, 144, 89);
+	}</string>
+                           </property>
+                           <property name="text">
+                            <string/>
+                           </property>
+                           <property name="alignment">
+                            <set>Qt::AlignCenter</set>
+                           </property>
+                          </widget>
+                         </item>
+                        </layout>
+                       </item>
+                      </layout>
+                     </widget>
+                    </item>
+                   </layout>
+                  </widget>
+                 </item>
+                </layout>
+               </widget>
+              </item>
+             </layout>
+            </widget>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QStatusBar" name="statusbar">
+   <property name="styleSheet">
+    <string notr="true"/>
+   </property>
+  </widget>
+  <widget class="QMenuBar" name="menuBar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1368</width>
+     <height>28</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QMenuBar{
+	color: rgb(197, 197, 197);
+}
+
+QMenuBar::item:selected{
+background-color: rgb(63, 63, 63);
+selection-color: rgb(35, 39, 42);}
+
+</string>
+   </property>
+   <widget class="QMenu" name="menuMenu">
+    <property name="styleSheet">
+     <string notr="true">QMenu{
+	background-color: rgb(0, 0, 0);
+	color: rgb(197, 197, 197);
+	selection-color: rgbrgb(255, 255, 255);
+	font: 75 11pt &quot;Consolas&quot;;
+	selection-background-color:rgb(63, 63, 63);
+}r</string>
+    </property>
+    <property name="title">
+     <string>Menu</string>
+    </property>
+    <addaction name="actionOpen_study"/>
+    <addaction name="actionClose_study"/>
+    <addaction name="actionDicom_info"/>
+    <addaction name="actionSave_As"/>
+    <addaction name="actionExit"/>
+   </widget>
+   <addaction name="menuMenu"/>
+  </widget>
+  <widget class="QToolBar" name="toolBar">
+   <property name="windowTitle">
+    <string>toolBar</string>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QToolBar{
+	background-color: rgb(0, 0, 0);
+	border-top:  1px solid rgb(59, 66, 71);
+
+	}
+
+QToolTip{
+    background-color: rgb(181, 192, 208);
+    color: rgb(63, 63, 63); 
+}</string>
+   </property>
+   <property name="iconSize">
+    <size>
+     <width>30</width>
+     <height>30</height>
+    </size>
+   </property>
+   <property name="floatable">
+    <bool>true</bool>
+   </property>
+   <attribute name="toolBarArea">
+    <enum>TopToolBarArea</enum>
+   </attribute>
+   <attribute name="toolBarBreak">
+    <bool>false</bool>
+   </attribute>
+   <addaction name="actionmanualROI"/>
+   <addaction name="actionellipseROI"/>
+   <addaction name="actionclear"/>
+  </widget>
+  <action name="actionLoad">
+   <property name="icon">
+    <iconset>
+     <normaloff>:/images/slike/icons8-folder-94.png</normaloff>:/images/slike/icons8-folder-94.png</iconset>
+   </property>
+   <property name="text">
+    <string>Open study</string>
+   </property>
+  </action>
+  <action name="actionUnload">
+   <property name="text">
+    <string>Close study</string>
+   </property>
+  </action>
+  <action name="actionData_entry">
+   <property name="text">
+    <string>Data entry</string>
+   </property>
+  </action>
+  <action name="actionOpen_study">
+   <property name="checkable">
+    <bool>false</bool>
+   </property>
+   <property name="checked">
+    <bool>false</bool>
+   </property>
+   <property name="enabled">
+    <bool>true</bool>
+   </property>
+   <property name="icon">
+    <iconset resource="icons.qrc">
+     <normaloff>:/slike/slike/icons8-folder-53.png</normaloff>:/slike/slike/icons8-folder-53.png</iconset>
+   </property>
+   <property name="text">
+    <string>Open study</string>
+   </property>
+   <property name="shortcut">
+    <string>Ctrl+O</string>
+   </property>
+  </action>
+  <action name="actionClose_study">
+   <property name="icon">
+    <iconset resource="icons.qrc">
+     <normaloff>:/slike/slike/icons8-cross-mark-48.png</normaloff>:/slike/slike/icons8-cross-mark-48.png</iconset>
+   </property>
+   <property name="text">
+    <string>Close study</string>
+   </property>
+   <property name="shortcut">
+    <string>Ctrl+Del</string>
+   </property>
+  </action>
+  <action name="actionData_entry_2">
+   <property name="icon">
+    <iconset>
+     <normaloff>:/images/slike/icons8-shared-document-32.png</normaloff>:/images/slike/icons8-shared-document-32.png</iconset>
+   </property>
+   <property name="text">
+    <string>Data entry</string>
+   </property>
+  </action>
+  <action name="actionDicom_info">
+   <property name="icon">
+    <iconset resource="icons.qrc">
+     <normaloff>:/slike/slike/icons8-shared-document-32.png</normaloff>:/slike/slike/icons8-shared-document-32.png</iconset>
+   </property>
+   <property name="text">
+    <string>Dicom info</string>
+   </property>
+   <property name="shortcut">
+    <string>Ctrl+I</string>
+   </property>
+  </action>
+  <action name="actionmanualROI">
+   <property name="checkable">
+    <bool>true</bool>
+   </property>
+   <property name="icon">
+    <iconset resource="icons.qrc">
+     <normaloff>:/slike/slike/icons8-draw-48.png</normaloff>:/slike/slike/icons8-draw-48.png</iconset>
+   </property>
+   <property name="text">
+    <string>manualROI</string>
+   </property>
+   <property name="toolTip">
+    <string>manualROI</string>
+   </property>
+   <property name="statusTip">
+    <string/>
+   </property>
+   <property name="whatsThis">
+    <string/>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>8</pointsize>
+    </font>
+   </property>
+   <property name="autoRepeat">
+    <bool>true</bool>
+   </property>
+  </action>
+  <action name="actionellipseROI">
+   <property name="checkable">
+    <bool>true</bool>
+   </property>
+   <property name="checked">
+    <bool>false</bool>
+   </property>
+   <property name="icon">
+    <iconset resource="icons.qrc">
+     <normaloff>:/slike/slike/icons8-ellipse-24.png</normaloff>:/slike/slike/icons8-ellipse-24.png</iconset>
+   </property>
+   <property name="text">
+    <string>ellipseROI</string>
+   </property>
+  </action>
+  <action name="actionclear">
+   <property name="checkable">
+    <bool>true</bool>
+   </property>
+   <property name="icon">
+    <iconset resource="icons.qrc">
+     <normaloff>:/slike/slike/icons8-undo-26.png</normaloff>:/slike/slike/icons8-undo-26.png</iconset>
+   </property>
+   <property name="text">
+    <string>clear</string>
+   </property>
+  </action>
+  <action name="actionSave_As">
+   <property name="icon">
+    <iconset resource="icons.qrc">
+     <normaloff>:/slike/slike/sws.png</normaloff>:/slike/slike/sws.png</iconset>
+   </property>
+   <property name="text">
+    <string>Save</string>
+   </property>
+   <property name="shortcut">
+    <string>Ctrl+S</string>
+   </property>
+  </action>
+  <action name="actionExit">
+   <property name="icon">
+    <iconset resource="icons.qrc">
+     <normaloff>:/slike/slike/exit.png</normaloff>:/slike/slike/exit.png</iconset>
+   </property>
+   <property name="text">
+    <string>Exit</string>
+   </property>
+   <property name="shortcut">
+    <string>Ctrl+E</string>
+   </property>
+  </action>
+ </widget>
+ <customwidgets>
+  <customwidget>
+   <class>MatplotLibPlotWidget</class>
+   <extends>QWidget</extends>
+   <header>matplotlib_plot.h</header>
+   <container>1</container>
+  </customwidget>
+ </customwidgets>
+ <resources>
+  <include location="icons.qrc"/>
+ </resources>
+ <connections/>
+</ui>

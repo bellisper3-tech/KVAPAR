@@ -1,0 +1,18 @@
+<RCC>
+  <qresource prefix="slike">
+    <file>slike/etf_logo.png</file>
+    <file>slike/icons8-cross-mark-48.png</file>
+    <file>slike/icons8-document-24.png</file>
+    <file>slike/icons8-draw-24.png</file>
+    <file>slike/icons8-draw-48.png</file>
+    <file>slike/icons8-ellipse-24.png</file>
+    <file>slike/icons8-folder-53.png</file>
+    <file>slike/icons8-folder-94.png</file>
+    <file>slike/icons8-shared-document-32.png</file>
+    <file>slike/exit.png</file>
+    <file>slike/icons8-shared-document-48.png</file>
+    <file>slike/icons8-undo-26.png</file>
+    <file>slike/s.png</file>
+    <file>slike/sws.png</file>
+  </qresource>
+</RCC>
